@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Tugas Kuliah</title>
+    <!-- Menghubungkan file CSS untuk tampilan halaman -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Judul utama aplikasi -->
+        <h1>Daftar Tugas Kuliah</h1>
+
+        <!-- Form untuk menambah (Create) atau mengedit (Update) tugas -->
+        <form id="tugas-form" class="card">
+            <h2 id="form-title">Tambah Tugas</h2>
+
+            <!-- Menyimpan ID tugas saat mode edit -->
+            <input type="hidden" id="tugas-id">
+
+            <label for="judul_tugas">Judul Tugas</label>
+            <input type="text" id="judul_tugas" placeholder="Masukkan judul tugas" required>
+
+            <label for="mata_kuliah">Mata Kuliah</label>
+            <input type="text" id="mata_kuliah" placeholder="Masukkan nama mata kuliah" required>
+
+            <label for="status">Status</label>
+            <select id="status">
+                <option value="Belum">Belum</option>
+                <option value="Selesai">Selesai</option>
+            </select>
+
+            <div class="actions">
+                <button type="submit" id="btn-submit">Simpan</button>
+                <button type="button" id="btn-cancel" class="hidden">Batal</button>
+            </div>
+        </form>
+
+        <!-- Tabel untuk menampilkan daftar tugas (Read) dan tombol aksi (Edit/Hapus) -->
+        <div class="card">
+            <h2>List Tugas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Judul Tugas</th>
+                        <th>Mata Kuliah</th>
+                        <th>Status</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <!-- Isi tabel akan diisi otomatis oleh JavaScript -->
+                <tbody id="tugas-list"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Menghubungkan file JavaScript untuk logika CRUD -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+/* Pengaturan dasar halaman */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Wadah utama agar konten berada di tengah dengan lebar maksimal */
+.container {
+    max-width: 800px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #1e293b;
+}
+
+/* Kotak kartu untuk membungkus form dan tabel */
+.card {
+    background-color: #ffffff;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Label dan kolom input form */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 9px;
+    margin-bottom: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Tombol umum dan variasi warna tombol */
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: #ffffff;
+    background-color: #2563eb;
+}
+
+.btn-edit {
+    background-color: #f59e0b;
+    padding: 5px 10px;
+}
+
+.btn-delete {
+    background-color: #ef4444;
+    padding: 5px 10px;
+}
+
+#btn-cancel {
+    background-color: #64748b;
+}
+
+/* Kelas untuk menyembunyikan elemen (misalnya tombol Batal) */
+.hidden {
+    display: none;
+}
+
+/* Pengaturan tampilan tabel daftar tugas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 10px 8px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+th {
+    background-color: #f8fafc;
+}
